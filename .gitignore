@@ -1,0 +1,10 @@
+node_modules/
+.env
+uploads/
+restclient/
+evidencias/
+.server.pid
+*.sql
+npm-debug.log*
+coverage/
+.DS_Store

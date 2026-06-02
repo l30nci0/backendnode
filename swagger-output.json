@@ -1,0 +1,69 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Backend API Node.js",
+    "description": "API MVC con JWT, CRUD, archivos, bitacora y manejo de errores.",
+    "version": "1.0.0"
+  },
+  "host": "localhost:3000",
+  "basePath": "/",
+  "schemes": ["http"],
+  "securityDefinitions": {
+    "Bearer": {
+      "type": "apiKey",
+      "name": "Authorization",
+      "in": "header",
+      "description": "Use el formato: Bearer <token>"
+    }
+  },
+  "paths": {
+    "/api/auth": {
+      "post": { "summary": "Inicio de sesion", "tags": ["Auth"] }
+    },
+    "/api/tiempo": {
+      "get": { "summary": "Tiempo restante de sesion", "tags": ["Auth"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/categorias": {
+      "get": { "summary": "Obtener categorias", "tags": ["Categorias"], "security": [{ "Bearer": [] }] },
+      "post": { "summary": "Agregar categoria", "tags": ["Categorias"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/categorias/{id}": {
+      "get": { "summary": "Obtener categoria por id", "tags": ["Categorias"], "security": [{ "Bearer": [] }] },
+      "put": { "summary": "Actualizar categoria", "tags": ["Categorias"], "security": [{ "Bearer": [] }] },
+      "delete": { "summary": "Eliminar categoria", "tags": ["Categorias"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/productos": {
+      "get": { "summary": "Obtener productos", "tags": ["Productos"], "security": [{ "Bearer": [] }] },
+      "post": { "summary": "Agregar producto", "tags": ["Productos"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/productos/{id}": {
+      "get": { "summary": "Obtener producto por id", "tags": ["Productos"], "security": [{ "Bearer": [] }] },
+      "put": { "summary": "Actualizar producto", "tags": ["Productos"], "security": [{ "Bearer": [] }] },
+      "delete": { "summary": "Eliminar producto", "tags": ["Productos"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/usuarios": {
+      "get": { "summary": "Obtener usuarios", "tags": ["Usuarios"], "security": [{ "Bearer": [] }] },
+      "post": { "summary": "Agregar usuario", "tags": ["Usuarios"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/usuarios/{id}": {
+      "get": { "summary": "Obtener usuario por id", "tags": ["Usuarios"], "security": [{ "Bearer": [] }] },
+      "put": { "summary": "Actualizar usuario", "tags": ["Usuarios"], "security": [{ "Bearer": [] }] },
+      "delete": { "summary": "Eliminar usuario", "tags": ["Usuarios"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/roles": {
+      "get": { "summary": "Obtener roles", "tags": ["Roles"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/archivos": {
+      "get": { "summary": "Obtener archivos", "tags": ["Archivos"], "security": [{ "Bearer": [] }] },
+      "post": { "summary": "Agregar archivo", "tags": ["Archivos"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/archivos/{id}": {
+      "get": { "summary": "Descargar archivo", "tags": ["Archivos"], "security": [{ "Bearer": [] }] },
+      "put": { "summary": "Actualizar archivo", "tags": ["Archivos"], "security": [{ "Bearer": [] }] },
+      "delete": { "summary": "Eliminar archivo", "tags": ["Archivos"], "security": [{ "Bearer": [] }] }
+    },
+    "/api/bitacora": {
+      "get": { "summary": "Obtener bitacora", "tags": ["Bitacora"], "security": [{ "Bearer": [] }] }
+    }
+  }
+}
